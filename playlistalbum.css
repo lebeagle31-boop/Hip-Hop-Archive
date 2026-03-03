@@ -1,0 +1,122 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+
+body {
+  background: #0b0b0b;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0b0b0b; /* même noir que la page d'accueil */
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222; /* optionnel, pour la séparation */
+}
+
+/* Liens de la navbar */
+.navbar a,
+.navbar a:visited,
+.navbar a:hover,
+.navbar a:active {
+  color: #ccc; /* couleur par défaut */
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif; /* même police sur toutes les pages */
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #fff; /* couleur au survol */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #fff;
+}
+
+/* SECTION PLAYLIST */
+
+.playlist-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.playlist-section h2 {
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+/* CONTAINER */
+
+.playlist-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* CARD */
+
+.playlist-card {
+  background: #111;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.playlist-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.8);
+}
+
+/* IFRAME */
+
+.playlist-card iframe {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+/* FOOTER (optionnel) */
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  margin-top: 60px;
+  color: #777;
+}

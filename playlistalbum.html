@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="navbar.css"> <!-- style commun -->
+  <link rel="stylesheet" href="playlistalbum.css"> <!-- style spécifique page -->
+  <meta charset="UTF-8">
+  <title>Playlists / Albums</title>
+  <link rel="stylesheet" href="playlistalbumcss.css">
+  <style>
+    body {
+      background: #0b0b0b;
+      color: #f1f1f1;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 20px 40px;
+      background: #111;
+      border-bottom: 1px solid #222;
+    }
+
+    .navbar a {
+      color: #ccc;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #fff;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 40px;
+      color: #ccc;
+    }
+
+    .playlists {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .playlist-card {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      width: 320px;
+      text-align: center;
+    }
+
+    .playlist-card h3 {
+      margin-bottom: 15px;
+      font-size: 1.2em;
+      color: #1db954;
+    }
+
+    iframe {
+      border-radius: 12px;
+      width: 100%;
+      height: 152px;
+      border: none;
+    }
+
+    @media(max-width: 700px) {
+      .playlists {
+        flex-direction: column;
+        align-items: center;
+      }
+      .playlist-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="france.html">FRANCE</a>
+    <a href="usa.html">USA</a>
+    <a href="blog.html">Blog</a>
+    <a href="playlistalbum.html">Playlists / Albums</a>
+  </nav>
+</header>
+
+  <div class="content">
+    <h2>Playlists / Albums</h2>
+    <p>Découvrez nos playlists pour explorer le meilleur du rap français et du rap US old school.</p>
+
+    <div class="playlists">
+      
+      <!-- Playlist 1 -->
+      <div class="playlist-card">
+        <h3>Old School US</h3>
+        <iframe 
+          src="https://open.spotify.com/embed/playlist/0C2zyPdlkbWHrwVg9gqNdU" 
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <!-- Playlist 2 -->
+      <div class="playlist-card">
+        <h3>Rap Français</h3>
+        <iframe 
+          src="https://open.spotify.com/embed/playlist/1HhT1cnGRsaWLfhXmpGwl4" 
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

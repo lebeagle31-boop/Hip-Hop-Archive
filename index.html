@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="navbar.css"> <!-- style commun -->
+  <link rel="stylesheet" href="rap-fr.css"> <!-- style spécifique page -->
+  <meta charset="UTF-8">
+  <title>Hip Hop Archive</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background: #111;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Navbar en haut à droite */
+    .navbar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 20px 30px;
+      position: absolute;
+      width: 100vw;
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: normal;
+      font-size: 1em;
+      transition: color 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ccc;
+    }
+
+    /* Section principale */
+    .hero {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('images/hiphop-bg.jpg') no-repeat center center;
+      background-size: cover;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 4em;
+      margin: 0 0 50px 0;
+      font-weight: normal;
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    .hero blockquote {
+      font-size: 1.8em;
+      color: #fff;
+      max-width: 800px;
+      line-height: 1.7;
+      font-style: italic;
+      padding-left: 0; /* Plus de trait à gauche */
+      margin: 0;
+    }
+
+    .hero cite {
+      display: block;
+      margin-top: 20px;
+      font-size: 1.2em;
+      color: #fff;
+      font-style: normal;
+    }
+
+    /* Responsive */
+    @media (max-width:768px) {
+      .hero h1 {
+        font-size: 2.5em;
+      }
+      .hero blockquote {
+        font-size: 1.2em;
+        max-width: 90%;
+      }
+      .navbar a {
+        margin-left: 12px;
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="france.html">FRANCE</a>
+    <a href="usa.html">USA</a>
+    <a href="blog.html">Blog</a>
+    <a href="playlistalbum.html">Playlists / Albums</a>
+  </nav>
+</header>
+
+  <section class="hero">
+    <h1>Hip Hop Archive</h1>
+    <blockquote>
+      "Le hip-hop n'est pas seulement une musique, c'est un mouvement qui raconte nos vies et nos quartiers."
+      <cite>Kool Herc</cite>
+    </blockquote>
+  </section>
+
+</body>
+</html>

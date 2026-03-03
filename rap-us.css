@@ -1,0 +1,120 @@
+/* rap-us.css */
+
+/* Reset minimal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Body */
+body.page-us {
+  background-color: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0b0b0b; /* même noir que la page d'accueil */
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222; /* optionnel, pour la séparation */
+}
+
+/* Liens de la navbar */
+.navbar a,
+.navbar a:visited,
+.navbar a:hover,
+.navbar a:active {
+  color: #ccc; /* couleur par défaut */
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif; /* même police sur toutes les pages */
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #fff; /* couleur au survol */
+}
+
+/* Section content */
+.content {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Each section with image and text */
+.section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+/* Alternance gauche / droite */
+.section.image-left img {
+  order: 0;
+}
+
+.section.image-right img {
+  order: 1;
+}
+
+.section img {
+  width: 45%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  margin: 10px;
+}
+
+/* Text container */
+.section .text {
+  width: 50%;
+  margin: 10px;
+}
+
+.section h2 {
+  color: #1a1a1a;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.section h3 {
+  color: #333;
+  font-size: 1.5em;
+  margin-bottom: 12px;
+}
+
+.section p {
+  margin-bottom: 12px;
+  font-size: 1.05em;
+}
+
+.artist-list {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .section {
+    flex-direction: column;
+  }
+
+  .section img, .section .text {
+    width: 100%;
+  }
+
+  .section img {
+    margin-bottom: 15px;
+  }
+}

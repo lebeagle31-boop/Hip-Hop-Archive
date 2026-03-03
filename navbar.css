@@ -1,0 +1,39 @@
+/* navbar.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background-color: #0b0b0b; /* même noir que la page d'accueil */
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.navbar nav a,
+.navbar nav a:visited,
+.navbar nav a:hover,
+.navbar nav a:active {
+  color: #ccc;
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif; /* même police sur toutes les pages */
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #fff;
+}
